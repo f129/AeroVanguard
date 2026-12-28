@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360mm" height="75mm" viewBox="-10 -20 360 75">
+<polygon points="0.0,0.0 340.0,0.0 340.0,45.0 0.0,45.0" fill="none" stroke="black" stroke-width="0.3"/>
+<text x="0" y="-8" font-size="5" font-family="Arial">Elevator - 340 x 45, bevel the front edge 45 deg on both sides</text>
+<line x1="0" y1="50" x2="100" y2="50" stroke="black" stroke-width="0.3"/><text x="0" y="54.5" font-size="3.5" font-family="Arial">100 mm check line - print at 100%</text>
+</svg>

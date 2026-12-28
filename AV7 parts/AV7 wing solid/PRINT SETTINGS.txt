@@ -1,0 +1,34 @@
+AeroVanguard - solid wing (AV7S), Bambu Studio, P1P, 0.4 nozzle, PLA Basic
+
+Files: AV7S-WING-L1/L2/L3, AV7S-WING-R1/R2/R3, AV7S-SPAR-JOINER
+The wing pieces are SOLID shapes: the slicer makes the walls and infill.
+Same outside shape, spar hole, pin/bolt holes and aileron cut-out as before.
+
+NEW
+- Rear spar hole, 8.1 mm, for a 7.87 mm carbon arrow, 89 mm behind the leading edge,
+  running through all three pieces of each half (open at the root, closed 4 mm before the tip).
+  Cut one arrow per wing half to 592 mm. Slide it in from the root before gluing the halves together.
+- Spar joiner is now 120 mm long (60 mm into each half). Pockets in L1/R1 are 61 mm deep.
+
+WING PIECES - recommended (about 460 g for the whole wing)
+  Process        0.20mm Standard @BBL P1P
+  Wall loops     1   (or 2 near the root pieces L1/R1 if weight allows)
+  Top shell      0.6 mm (3 layers)
+  Bottom shell   0.6 mm (3 layers)
+  Infill         5 % gyroid
+  Detect thin wall  ON
+  Support        OFF
+  Orientation    stand each piece on its root face (the end nearest the fuselage), leading edge to the side
+
+WING PIECES - mentor recipe (strongest, about 700 g for the whole wing)
+  Wall loops 2, top/bottom shell 0.8 mm, infill 5 % gyroid. Everything else as above.
+  Warning: this makes the plane roughly 250 g heavier than the recommended recipe.
+
+SPAR JOINER
+  PETG if possible (PLA works but is more brittle), 6 wall loops, 100 % infill,
+  print lying flat along its length, support OFF.
+
+ASSEMBLY
+- Glue segment joints with epoxy over the whole end face, with the 10 mm spar AND the rear arrow
+  passing through both pieces. Tape every joint top and bottom.
+- Epoxy the joiner into both halves; epoxy the 10 mm spar into the joiner.

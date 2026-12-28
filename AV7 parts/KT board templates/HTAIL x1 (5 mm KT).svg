@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360mm" height="134mm" viewBox="-10 -20 360 134">
+<polygon points="0.0,0.0 340.0,0.0 340.0,104.0 0.0,104.0" fill="none" stroke="black" stroke-width="0.3"/>
+<text x="0" y="-8" font-size="5" font-family="Arial">Horizontal stabiliser - 340 x 104, front edge at top</text>
+<line x1="0" y1="109" x2="100" y2="109" stroke="black" stroke-width="0.3"/><text x="0" y="113.5" font-size="3.5" font-family="Arial">100 mm check line - print at 100%</text>
+</svg>

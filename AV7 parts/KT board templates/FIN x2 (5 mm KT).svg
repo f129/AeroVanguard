@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130mm" height="140mm" viewBox="-10 -20 130 140">
+<polygon points="0.0,110.0 62.0,110.0 110.0,76.4 110.0,0.0 40.0,0.0" fill="none" stroke="black" stroke-width="0.3"/>
+<text x="0" y="-8" font-size="5" font-family="Arial">FIN - cut 2 from 5 mm KT board. Root 110 with 35 deg notch at the back (clears the elevator), tip 70, height 110</text>
+<line x1="0" y1="115" x2="100" y2="115" stroke="black" stroke-width="0.3"/><text x="0" y="119.5" font-size="3.5" font-family="Arial">100 mm check line - print at 100%</text>
+</svg>
